@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Автокликер для macOS — нажимает, когда появляется нужный текст</title>
+<meta name="description" content="Автокликер для macOS: следит за экраном и нажимает на нужную кнопку, когда появляется заданный текст. Распознавание на устройстве.">
+<style>
+  :root { --accent: #2fcc99; --bg: #0f1115; --card: #171a21; --text: #e8eaf0; --muted: #9aa3b2; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 64px 0 32px; text-align: center; }
+  h1 { font-size: 2.4rem; margin: 0 0 12px; }
+  .lead { color: var(--muted); font-size: 1.15rem; max-width: 640px; margin: 0 auto 28px; }
+  .btn { display: inline-block; background: var(--accent); color: #0b1a14; font-weight: 600; padding: 14px 28px; border-radius: 10px; text-decoration: none; }
+  .btn:hover { opacity: .9; }
+  .note { color: var(--muted); font-size: .9rem; margin-top: 12px; }
+  section { padding: 36px 0; border-top: 1px solid #242936; }
+  h2 { font-size: 1.5rem; margin: 0 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border-radius: 12px; padding: 20px; }
+  .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  ol, ul { padding-left: 22px; color: var(--muted); }
+  li { margin-bottom: 8px; }
+  code { background: #232836; padding: 2px 6px; border-radius: 6px; font-size: .9em; }
+  details { background: var(--card); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { color: var(--muted); margin: 10px 0 0; }
+  footer { border-top: 1px solid #242936; padding: 28px 0 48px; color: var(--muted); font-size: .9rem; text-align: center; }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <h1>Автокликер для macOS</h1>
+  <p class="lead">Следит за экраном и нажимает на нужную кнопку, когда появляется заданный текст. Распознавание работает на вашем Mac, без отправки экрана в интернет.</p>
+  <a class="btn" href="#download">Скачать для macOS 14+</a>
+  <p class="note">Бесплатной версии нет. Цена и способ оплаты — на странице покупки.</p>
+</header>
+
+<section class="wrap">
+  <h2>Как это работает</h2>
+  <div class="grid">
+    <div class="card"><h3>1. Правило</h3><p>Укажите текст, который ждёте, например «Вы ещё здесь?», и кнопку для нажатия.</p></div>
+    <div class="card"><h3>2. Распознавание</h3><p>Текст на экране распознаёт встроенный движок Apple Vision (русский и английский).</p></div>
+    <div class="card"><h3>3. Нажатие</h3><p>Когда текст появился, кликер нажимает нужную надпись и ждёт, пока она исчезнет.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Что умеет</h2>
+  <ul>
+    <li>Несколько правил одновременно, каждое можно включить или выключить.</li>
+    <li>Ограничение правила конкретной программой.</li>
+    <li>Глобальная горячая клавиша ⌃⌥⌘K.</li>
+    <li>Плашка и кружок на месте нажатия, чтобы видеть работу.</li>
+    <li>Журнал: что и где было нажато.</li>
+    <li>Окно «Что видит кликер» для поиска точного текста.</li>
+  </ul>
+</section>
+
+<section class="wrap" id="download">
+  <h2>Установка</h2>
+  <ol>
+    <li>Скачайте <code>Автокликер.dmg</code> и перетащите приложение в «Программы».</li>
+    <li>При первом запуске macOS может предупредить, что приложение от неизвестного разработчика. Откройте «Системные настройки → Конфиденциальность и безопасность» и нажмите «Всё равно открыть».</li>
+    <li>Выдайте разрешения «Запись экрана» и «Универсальный доступ». Без них кликер не работает.</li>
+  </ol>
+  <p class="note">Требуется macOS 14 Sonoma или новее.</p>
+</section>
+
+<section class="wrap">
+  <h2>Вопросы</h2>
+  <details>
+    <summary>Зачем нужны разрешения?</summary>
+    <p>«Запись экрана» нужна, чтобы видеть текст. «Универсальный доступ» нужен, чтобы нажимать кнопки. Без них приложение ничего не сможет.</p>
+  </details>
+  <details>
+    <summary>Кликер нажмёт что-то лишнее?</summary>
+    <p>Нет, если правило точное. Текст ищется целыми словами, а окна самого кликера он не трогает. Для узких случаев задайте ограничение по программе.</p>
+  </details>
+  <details>
+    <summary>Нужен ли интернет?</summary>
+    <p>Нет. Распознавание работает на вашем Mac.</p>
+  </details>
+  <details>
+    <summary>Можно ли использовать с любым сервисом?</summary>
+    <p>Ответственность за использование лежит на пользователе. Перед автоматизацией проверьте правила сервиса, который вы используете.</p>
+  </details>
+</section>
+
+<footer class="wrap">
+  © 2026 Berkli. Все права защищены.
+</footer>
+
+</body>
+</html>

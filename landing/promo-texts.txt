@@ -1,0 +1,98 @@
+ТЕКСТЫ ДЛЯ ПРОДВИЖЕНИЯ (черновики, дорабатывайте под себя)
+
+Ссылки:
+- Лендинг: https://gordienkoivan03-hash.github.io/autoclicker/
+- Репозиторий: https://github.com/gordienkoivan03-hash/autoclicker
+- Скачать (.dmg): https://github.com/gordienkoivan03-hash/autoclicker/releases/tag/v1.0
+- Обратная связь: https://github.com/gordienkoivan03-hash/autoclicker/issues
+
+==============================================================
+1. SHOW HN (Hacker News), на английском
+==============================================================
+
+Заголовок:
+Show HN: Autoclicker for macOS that clicks a button when a given text appears on screen
+
+Текст:
+Hi HN, I built a small macOS utility that watches the screen, recognizes text on-device with Apple's Vision framework, and clicks a chosen button when a rule's trigger text appears. Example rule: when "Are you still there?" shows up, click "Yes".
+
+Details:
+- Runs locally; the screen is not sent anywhere.
+- Multiple rules, each can be toggled; optional limit to a specific app.
+- Global shortcut Control+Option+Command+K.
+- Log of what was clicked and where.
+- Requires macOS 14 Sonoma or newer.
+- Not notarized yet, so macOS will warn on first launch (System Settings > Privacy & Security > Open Anyway).
+
+Source is public, but the license is "All rights reserved" (you can read the code, not reuse it).
+
+I'd appreciate feedback, especially on how well text matching works for your apps and what breaks. Happy to answer questions.
+
+Лендинг: https://gordienkoivan03-hash.github.io/autoclicker/
+
+==============================================================
+2. PRODUCT HUNT
+==============================================================
+
+Текст полностью в файле landing/product-hunt.txt. Добавьте скриншоты и короткое видео перед публикацией.
+
+==============================================================
+3. REDDIT (r/macapps, r/MacOS), на английском
+==============================================================
+
+Заголовок:
+I made a free-to-look-at macOS utility that clicks a button when chosen text appears on screen
+
+Текст:
+Built this for myself and decided to share it. It watches the screen, reads text with Apple's on-device Vision, and clicks a button you pick when a trigger text appears. For example, when a "Still there?" prompt shows up, it clicks "Yes".
+
+macOS 14+. Not notarized, so you'll need to allow it in Privacy & Security on first launch. Screen never leaves your Mac.
+
+Download and README: https://github.com/gordienkoivan03-hash/autoclicker
+
+Feedback and bug reports are welcome in Issues. I'm mostly interested in what doesn't work for your apps.
+
+(Перед публикацией проверьте правила сабреддита про self-promotion.)
+
+==============================================================
+4. TELEGRAM / РУССКОЯЗЫЧНЫЕ ЧАТЫ
+==============================================================
+
+Привет! Сделал утилиту для macOS: Автокликер следит за экраном и нажимает нужную кнопку, когда появляется заданный текст. Например, всплыло «Вы ещё здесь?» — кликер нажмёт «Да».
+
+Что важно:
+— распознавание работает на вашем Mac, экран никуда не отправляется;
+— нужна macOS 14 или новее;
+— приложение пока не подписано Apple, при первом запуске выберите «Всё равно открыть» в Конфиденциальности и безопасности;
+— нужны разрешения «Запись экрана» и «Универсальный доступ».
+
+Скачать и инструкция: https://github.com/gordienkoivan03-hash/autoclicker/releases/tag/v1.0
+Лендинг: https://gordienkoivan03-hash.github.io/autoclicker/
+Баги и пожелания — в Issues: https://github.com/gordienkoivan03-hash/autoclicker/issues
+
+Буду рад отзывам, особенно если что-то не работает в ваших программах.
+
+==============================================================
+5. КОРОТКИЙ ТЕКСТ ДЛЯ ПОДПИСИ К ВИДЕО
+==============================================================
+
+Автокликер для macOS: когда на экране появляется нужный текст, кликер сам нажимает кнопку. Распознавание на устройстве, экран никуда не уходит. macOS 14+.
+
+==============================================================
+6. ЧЕРНОВИК ОТВЕТА НА ТИПОВЫЕ ВОПРОСЫ
+==============================================================
+
+«Это обход правил сервисов?»
+Ответ: Программа автоматизирует действия на экране, и ответственность за то, как её используют, лежит на пользователе. Перед автоматизацией проверяйте правила сервиса, с которым работаете.
+
+«Почему macOS ругается?»
+Ответ: Приложение пока не подписано Apple (нотаризация платная и требует аккаунта). Откройте «Системные настройки → Конфиденциальность и безопасность» и нажмите «Всё равно открыть».
+
+«Экран отправляется в интернет?»
+Ответ: Нет. Распознавание работает на вашем Mac.
+
+==============================================================
+7. НЕЙТРАЛЬНЫЙ БЛОК: ОПИСАНИЕ И ОГОВОРКА
+==============================================================
+
+Автокликер для macOS следит за экраном и нажимает заданную кнопку, когда появляется нужный текст. Используйте его только там, где автоматизация разрешена правилами программы или сервиса. Ответственность за использование лежит на пользователе.
